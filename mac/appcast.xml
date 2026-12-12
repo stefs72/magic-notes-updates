@@ -1,0 +1,14 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Magic Notes</title>
+        <item>
+            <title>0.2.0</title>
+            <pubDate>Sat, 12 Dec 2026 16:09:59 +0100</pubDate>
+            <sparkle:version>202612121608</sparkle:version>
+            <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://raw.githubusercontent.com/stefs72/magic-notes-updates/main/mac/MagicNotes-0.2.0.zip" length="3966125" type="application/octet-stream" sparkle:edSignature="UnhpAzhjbzukhYP5HjyTh2Dl5jTUskbs7VBdxHQLKvuDuPoIty5B4TuDEhozHWIW7fLZGkkF0tdM8k8IQKSDDg=="/>
+        </item>
+    </channel>
+</rss>
