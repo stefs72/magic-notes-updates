@@ -1,0 +1,1 @@
+Update-Infos der Mac-Version (Sparkle-appcast.xml, pflegt die Mac-Seite).
