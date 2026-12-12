@@ -3,6 +3,17 @@
     <channel>
         <title>Magic Notes</title>
         <item>
+            <title>0.2.1</title>
+            <pubDate>Sat, 12 Dec 2026 21:03:07 +0100</pubDate>
+            <sparkle:version>202612122049</sparkle:version>
+            <sparkle:shortVersionString>0.2.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://raw.githubusercontent.com/stefs72/magic-notes-updates/main/mac/MagicNotes-0.2.1.zip" length="3966009" type="application/octet-stream" sparkle:edSignature="1fEKUOqUjCVFOTCGIRkeJso/7owa78mTC2JLfjwWl1fR6RAHCXqfQ2xORoJ8QE+mRROPqGw034Rr8mpOiWL3CQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://raw.githubusercontent.com/stefs72/magic-notes-updates/main/mac/Magic%20Notes202612122049-202612121608.delta" sparkle:deltaFrom="202612121608" length="75838" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="b34FTDInlRHgnV8+ePFQ3Vz7weAxz2gDlWfoAXs9dfOythKrKrtdepB4k9Can3o0CPo9rsBWnX+T/fm1mVRICA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.2.0</title>
             <pubDate>Sat, 12 Dec 2026 16:09:59 +0100</pubDate>
             <sparkle:version>202612121608</sparkle:version>
