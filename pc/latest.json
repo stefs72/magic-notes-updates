@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "notes": "",
+  "pub_date": "2026-12-12T19:47:34.040Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZVJmbUdFOTM4TFFwRTBQRWxDQzNlVGFqaTl1Um1QZVMrL1YzZTdOcEE5RVJPUUhxQ1ZvSkpNZUxoOHVvQXB2OHRBdVRSNEprTmJ0bEdDSUVMZXVjemhZQi8zMjhXNFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTA0ODQzCWZpbGU6TWFnaWMgTm90ZXNfMC4yLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4wCmpWRnpJQ0llSW1jSnJwK0hGNGs0aEZROHlPVVdYWXBBUlJFWkFRcFljMXdTdDJVMnZwV0RIWkFPLzZkV3d0UTlrOC9BdE1SQnJXSkdMN2gxa29DWkFnPT0K",
+      "url": "https://github.com/stefs72/magic-notes-updates/releases/download/pc-v0.2.0/MagicNotes_0.2.0_x64-setup.exe"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZVJmbUdFOTM4TFFwRTBQRWxDQzNlVGFqaTl1Um1QZVMrL1YzZTdOcEE5RVJPUUhxQ1ZvSkpNZUxoOHVvQXB2OHRBdVRSNEprTmJ0bEdDSUVMZXVjemhZQi8zMjhXNFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTA0ODQzCWZpbGU6TWFnaWMgTm90ZXNfMC4yLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4wCmpWRnpJQ0llSW1jSnJwK0hGNGs0aEZROHlPVVdYWXBBUlJFWkFRcFljMXdTdDJVMnZwV0RIWkFPLzZkV3d0UTlrOC9BdE1SQnJXSkdMN2gxa29DWkFnPT0K",
+      "url": "https://github.com/stefs72/magic-notes-updates/releases/download/pc-v0.2.0/MagicNotes_0.2.0_x64-setup.exe"
+    }
+  }
+}
