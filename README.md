@@ -8,3 +8,6 @@ Der Quellcode ist nicht öffentlich.
 - Installer: unter «Releases» (Tags `pc-v…` und `mac-v…`)
 
 Jedes Update ist signiert. Die Apps installieren nur Updates mit gültiger Signatur.
+
+**Mac neu installieren:** https://github.com/stefs72/magic-notes-updates/raw/main/download/MagicNotes-Mac.dmg
+(öffnen, Magic Notes in den Ordner «Programme» ziehen, dann von dort starten)
