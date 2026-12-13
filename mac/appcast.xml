@@ -3,6 +3,19 @@
     <channel>
         <title>Magic Notes</title>
         <item>
+            <title>0.3.1</title>
+            <pubDate>Sun, 13 Dec 2026 16:27:54 +0100</pubDate>
+            <sparkle:version>202612131612</sparkle:version>
+            <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://raw.githubusercontent.com/stefs72/magic-notes-updates/main/mac/MagicNotes-0.3.1.zip" length="3991722" type="application/octet-stream" sparkle:edSignature="cvh4w6PdsSYKp2FbBwlW61MwBeCn+FnMnezqKDGPn+QZY2I1dpSViOv023CQZfI3gz+qcAELKUvjlzSwDlmpAQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://raw.githubusercontent.com/stefs72/magic-notes-updates/main/mac/Magic%20Notes202612131612-202612131153.delta" sparkle:deltaFrom="202612131153" length="193566" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="TxzpvbhbIw7yJekBMFNPVfdi8HL+lbvGOIbJzD4MG15OHrYcAnSe0TMOJXffg/dU29qa1j6hWnNboPKhRM2wDA=="/>
+                <enclosure url="https://raw.githubusercontent.com/stefs72/magic-notes-updates/main/mac/Magic%20Notes202612131612-202612122049.delta" sparkle:deltaFrom="202612122049" length="282354" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="tQSXiQwZmnu95UDcbzPzADsH6DSDiAZo/iozHVAQzlg8f0oxLuFU/fk0ydlunOEwZhhf1RpVJ/TdehgDgoJXCQ=="/>
+                <enclosure url="https://raw.githubusercontent.com/stefs72/magic-notes-updates/main/mac/Magic%20Notes202612131612-202612121608.delta" sparkle:deltaFrom="202612121608" length="283182" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="AJfdX3bRAAVUqlWBDLoF7GIeaI9DuQbCZtJOnFUOKgijGz/XkdH2Co4WUOV0lIfGl5EniFSPTkE4Xhg8rrq0AQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.3.0</title>
             <pubDate>Sun, 13 Dec 2026 13:07:41 +0100</pubDate>
             <sparkle:version>202612131153</sparkle:version>
