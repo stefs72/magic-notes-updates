@@ -3,6 +3,21 @@
     <channel>
         <title>Magic Notes</title>
         <item>
+            <title>0.6.0</title>
+            <pubDate>Sat, 19 Dec 2026 10:10:22 -0400</pubDate>
+            <sparkle:version>202612190605</sparkle:version>
+            <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://raw.githubusercontent.com/stefs72/magic-notes-updates/main/mac/MagicNotes-0.6.0.zip" length="4406316" type="application/octet-stream" sparkle:edSignature="0yLkK1/hqndjCEkZGLAO1eTXkT38Ixq0GQL4EStafvMttC5d3I8NUY9CsmFZ+ntcPAKZsTxcEXqJ/dn4vCYkBQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://raw.githubusercontent.com/stefs72/magic-notes-updates/main/mac/Magic%20Notes202612190605-202612161900.delta" sparkle:deltaFrom="202612161900" length="583474" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Qpbj1jG/TIM8MsR5ugipNGqU2CIOexDEmBVg9YfL74C3E7Sj0CUXnJkbFJmUl/Hm8vUNbNhwRFpzJUoS6mtUBA=="/>
+                <enclosure url="https://raw.githubusercontent.com/stefs72/magic-notes-updates/main/mac/Magic%20Notes202612190605-202612150826.delta" sparkle:deltaFrom="202612150826" length="753426" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="3SzNlG+jNCDyyl2ENdgQ0z5lq8UyCJmX1pRcy+xOCxrVWKqpWQePLZRAeH/jqk8ogfko2j4gzn1I+pR8w9HEDQ=="/>
+                <enclosure url="https://raw.githubusercontent.com/stefs72/magic-notes-updates/main/mac/Magic%20Notes202612190605-202612131612.delta" sparkle:deltaFrom="202612131612" length="795726" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="cAwlgQM4m5EAEbHvOX7uWDj5ef4/zr3txAY/IrpL7tYjmDagAT5NXoZOy9wsa6pbldb9/eaXqwG0eMpLR4RiBg=="/>
+                <enclosure url="https://raw.githubusercontent.com/stefs72/magic-notes-updates/main/mac/Magic%20Notes202612190605-202612131153.delta" sparkle:deltaFrom="202612131153" length="808726" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="cc+eHvZwdw/R75wB53I9OcAxA2tQ6RAMXjGm6TWcIon52w/Ds3Mt4ikCmhlwc1MyJrsMRKmg9Qy+/GwXCEt3Bg=="/>
+                <enclosure url="https://raw.githubusercontent.com/stefs72/magic-notes-updates/main/mac/Magic%20Notes202612190605-202612122049.delta" sparkle:deltaFrom="202612122049" length="832570" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="hx/oYlvP2WYOLY7BbHpbk33/ib3Al7joAAL2iurUnRRDjB9mbSqQRSmyZjB0nDxU7iWD7OYu/bX1M07erRLzCg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.5.0</title>
             <pubDate>Wed, 16 Dec 2026 19:02:28 +0100</pubDate>
             <sparkle:version>202612161900</sparkle:version>
@@ -54,17 +69,6 @@
             <sparkle:deltas>
                 <enclosure url="https://raw.githubusercontent.com/stefs72/magic-notes-updates/main/mac/Magic%20Notes202612131153-202612122049.delta" sparkle:deltaFrom="202612122049" length="266178" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="UvZI/yQ+BcQ62HlbrsO/6dmA0Wxa4BxUCwzITfU5UEfV2/ktNA2Fwg8b0fID0+ntCiXBFXIJ9zgNmgg5fwnQBA=="/>
                 <enclosure url="https://raw.githubusercontent.com/stefs72/magic-notes-updates/main/mac/Magic%20Notes202612131153-202612121608.delta" sparkle:deltaFrom="202612121608" length="266362" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="KOzav7Vt9BFxV8uKhkXncKngI+ZkSsytyn5MvO/SCYwh90gnUQG2xHnk3rIu+fsyyiPPWGiUxlYRzaXW80ThAA=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.2.1</title>
-            <pubDate>Sat, 12 Dec 2026 21:03:07 +0100</pubDate>
-            <sparkle:version>202612122049</sparkle:version>
-            <sparkle:shortVersionString>0.2.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://raw.githubusercontent.com/stefs72/magic-notes-updates/main/mac/MagicNotes-0.2.1.zip" length="3966009" type="application/octet-stream" sparkle:edSignature="1fEKUOqUjCVFOTCGIRkeJso/7owa78mTC2JLfjwWl1fR6RAHCXqfQ2xORoJ8QE+mRROPqGw034Rr8mpOiWL3CQ=="/>
-            <sparkle:deltas>
-                <enclosure url="https://raw.githubusercontent.com/stefs72/magic-notes-updates/main/mac/Magic%20Notes202612122049-202612121608.delta" sparkle:deltaFrom="202612121608" length="75838" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="b34FTDInlRHgnV8+ePFQ3Vz7weAxz2gDlWfoAXs9dfOythKrKrtdepB4k9Can3o0CPo9rsBWnX+T/fm1mVRICA=="/>
             </sparkle:deltas>
         </item>
     </channel>
